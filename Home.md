@@ -24,7 +24,7 @@ tfrecordutil.write_example_tfrecord(filename, dataset, schema)
 
 ## How to read TFRecord file
 
-```
+```python
 filename = 'test.tfrecord'
 schema = {
  'k-int': tf.int64,
