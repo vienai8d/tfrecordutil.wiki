@@ -22,7 +22,7 @@ dataset = tf.data.Dataset.from_tensor_slices(dict(df))
 tfrecordutil.write_example_tfrecord(filename, dataset, schema)
 ```
 
-# How to read TFRecord file
+## How to read TFRecord file
 
 ```
 filename = 'test.tfrecord'
