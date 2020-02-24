@@ -1,3 +1,8 @@
+# Runtime
+
+- Python3.7
+
+
 # CLI
 
 ## tfrecordutil-csv2tfrecord
