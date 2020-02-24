@@ -1,3 +1,14 @@
+# CLI
+
+```bash
+cat << EOT > sample.csv
+a,b,c
+1,a,3
+2,b,4
+EOT
+tfrecordutil-csv2tfrecord sample.csv sample.tfrecord
+```
+
 # Snippets
 
 ## How to create TFRecord file from DataFrame
