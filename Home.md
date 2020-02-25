@@ -51,5 +51,6 @@ schema = {
  'k-bytes': tf.string,
  'k-bool': tf.int64
 }
+
 dataset = tfrecordutil.read_example_tfrecord(filename, schema)
 ```
